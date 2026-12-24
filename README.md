@@ -1,1 +1,25 @@
 # Projeto-1
+import random
+jogar = "s"
+while jogar =="s":
+    secreto = random.randint(1, 100)
+    palpite = int(input("Qual o seu palpite: "))
+    tentativas = 1  # o primeiro palpite já conta
+
+    while palpite != secreto and tentativas < 7:
+        if secreto > palpite:
+            print("É maior")
+        else:
+            print("É menor")
+
+        restantes = 7 - tentativas
+        print(f"Faltam {restantes} tentativas restantes")
+        palpite = int(input("Qual o seu palpite: "))
+        tentativas += 1
+
+    if palpite == secreto:
+        print(f"Vc acertou, o número certo é {secreto}")
+        print(f"Você precisou de {tentativas} tentativas!")
+    else:
+        print(f"Você perdeu! O número era {secreto}")
+    jogar = input("Quer jogar dnv? (s/n)").lower()

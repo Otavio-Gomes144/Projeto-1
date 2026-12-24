@@ -44,3 +44,27 @@
         print(round(result, 3))
     else:
         print(f"'{operator}' is an invalid operator")
+
+Projeto-3
+
+    nickname = input("Qual o seu nickname? ")
+    idade = int(input("Qual a sua idade? "))
+    nivel = int(input("Qual o seu nível? "))
+    xp = int(input("Quanto de XP você tem? "))
+    moedas = float(input("Quantas moedas você tem? "))
+    novo_nivel = nivel + 5
+    
+    print(f"Olá {nickname}, você tem {idade} anos, está no nível {nivel} com {xp} de XP e possui {moedas} moedas.")
+    print(f"Mais 5 níveis foram adicionados, agora você está no nível {novo_nivel}.")
+
+Projeto-4
+
+        weight = float(input("Digite o seu peso: "))
+    unit = input("Digite a unidade de medida do seu peso (K ou L): ").upper()
+    
+    if unit == "K":
+        print(f"Seu peso é {round(weight * 2.205, 2)} Lbs.")
+    elif unit == "L":
+        print(f"Seu peso é {round(weight / 2.205, 2)} Kg.")
+    else:
+        print(f"'{unit}' é uma unidade de medida inválida.")

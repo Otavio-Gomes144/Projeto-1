@@ -23,3 +23,24 @@
     else:
         print(f"Você perdeu! O número era {secreto}")
     jogar = input("Quer jogar dnv? (s/n)").lower()
+
+#Projeto-2
+
+    operator = input("Enter in operator (+ -  * /): ")
+    num1 = float(input("Enter the first number: "))
+    num2 = float(input("Enter the second number: "))
+    
+    if operator == "+":
+        result = num1 + num2
+        print(round(result, 3))
+    elif operator == "-":
+        result = num1 - num2
+        print(round(result, 3))
+    elif operator == "*":
+        result = num1 * num2
+        print(round(result, 3))
+    elif operator == "/":
+        result = num1 / num2
+        print(round(result, 3))
+    else:
+        print(f"'{operator}' is an invalid operator")

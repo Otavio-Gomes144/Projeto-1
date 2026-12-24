@@ -1,11 +1,11 @@
 # Projeto-1
-import random
-jogar = "s"
-while jogar =="s":
-    secreto = random.randint(1, 100)
-    palpite = int(input("Qual o seu palpite: "))
-    tentativas = 1  # o primeiro palpite já conta
 
+    import random
+    jogar = "s"
+    while jogar == "s":
+        secreto = random.randint(1, 100)
+        palpite = int(input("Qual o seu palpite:"))
+        tentativas = 1 
     while palpite != secreto and tentativas < 7:
         if secreto > palpite:
             print("É maior")
